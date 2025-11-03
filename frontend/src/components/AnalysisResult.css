@@ -1,0 +1,59 @@
+/* frontend/src/components/AnalysisResult.css */
+
+.analysis-card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  margin-top: 2rem;
+  line-height: 1.6;
+}
+
+.analysis-card h2,
+.analysis-card h3 {
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.summary-text {
+  font-size: 1rem;
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.checklist {
+  list-style: none;
+  padding-left: 1rem;
+}
+
+.checklist li {
+  background: #e8f5e9;
+  margin: 0.3rem 0;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+}
+
+.risks {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.risk-item {
+  background: #fff3e0;
+  border-left: 4px solid #ffa726;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.notice {
+  margin-top: 2rem;
+  padding: 1rem;
+  text-align: center;
+  background: #f3f4f6;
+  border-radius: 8px;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
